@@ -1,0 +1,153 @@
+[
+  {
+    "srs_ids": [
+      "2.1."
+    ],
+    "result": "Catalogue renders seeded products",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "2.2."
+    ],
+    "result": "Name/category search selects matching items (partial requirement)",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "2.3."
+    ],
+    "result": "Catalogue includes price, stock and description; delivery availability not separately shown (partial requirement)",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "2.4.",
+      "3.1."
+    ],
+    "result": "Quantity and gift message are saved in cart",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "3.3."
+    ],
+    "result": "Subtotal for two roses is 998 and delivery charge is 50",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "3.2."
+    ],
+    "result": "Cart quantity update and removal work",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "3.5."
+    ],
+    "result": "Excessive stock quantity is rejected",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "3.4.",
+      "3.5."
+    ],
+    "result": "Past and malformed delivery dates are rejected",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "4.1."
+    ],
+    "result": "Simulated UPI and card options are offered; real payment not implemented (partial requirement)",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "4.2.",
+      "4.4.",
+      "4.5."
+    ],
+    "result": "Failed simulated payment is rejected and transaction is recorded",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "4.2.",
+      "4.4.",
+      "4.5.",
+      "5.1.",
+      "5.2."
+    ],
+    "result": "Successful simulated payment produces persisted order, transaction and receipt redirect",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "7.1."
+    ],
+    "result": "Receipt displays total, delivery, payment and transaction details",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "5.3."
+    ],
+    "result": "Stock decreased from 20 to 18 after confirmation",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "7.3."
+    ],
+    "result": "Order history links to persisted receipt",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [],
+    "result": "Different browser session cannot view another guest receipt",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "5.4.",
+      "8.2."
+    ],
+    "result": "Administrator sign-in opens dashboard and exposes order",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "5.5.",
+      "8.2."
+    ],
+    "result": "Invalid order transition rejected",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "5.5.",
+      "6.3.",
+      "8.2."
+    ],
+    "result": "Confirmed \u2192 Processing \u2192 Dispatched \u2192 Delivered; customer can view current local status",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "8.1."
+    ],
+    "result": "Admin adds and deactivates a catalogue item and updates stock",
+    "status": "Pass"
+  },
+  {
+    "srs_ids": [
+      "8.3.",
+      "8.4."
+    ],
+    "result": "Dashboard displays order, value, inventory and low-stock summary",
+    "status": "Pass"
+  }
+]
